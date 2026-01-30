@@ -1,8 +1,12 @@
 h1{
-  background-color: blue;
+  background-color: rgb(46, 46, 184);
   height: 3pc;
   width: 15pc;
-  color: aquamarine;
+  color: rgb(12, 231, 158);
   margin:1pc;
   padding: 1pc;
+}
+p{
+  color:red;
+  background-color: black;
 }
